@@ -1,0 +1,78 @@
+
+.subPageImgContent {
+    position: relative;
+    overflow-y: hidden;
+}
+
+.subPageImgContent .subPageImg {
+    background-image: url("https://cdnv2.t3vakfi.org/media/project/t3NewBg.jpg");
+    width: 100%;
+    height: 279px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.subPageImgContent .pagiHead {
+    padding: 20px 0 0 0;
+}
+
+.subPageImgContent .subPageImg {
+    width: 100%;
+}
+
+.subPageImgContent .subPageImg img {
+    width: 100%;
+}
+
+.subPageImgContent .subPageImg .pagiHead h3 {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 31px;
+    color: #fff;
+}
+
+.subPageImgContent .subPageImg .pagiHead .breadcrumb {
+    color: #fff;
+    margin: 0;
+}
+
+.subPageImgContent .subPageImg .pagiHead .breadcrumb a {
+    font-style: normal;
+    font-weight: 300;
+    font-size: 13px;
+    line-height: 16px;
+    color: #fff;
+}
+
+.projectLogo {
+    position: absolute;
+    bottom: 20px;
+    right: 0;
+}
+
+.projectLogo img {
+    max-height: 100px;
+}
+
+@media (max-width: 768px) {
+    .projectLogo {
+        position: absolute;
+        top: 40px;
+        right: 10px;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .subPageImgContent .subPageImg img {
+        height: 20%;
+    }
+
+
+}
+
+.slash {
+    font-size: 10px;
+    margin: 0 5px 0 5px;
+}

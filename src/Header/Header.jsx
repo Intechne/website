@@ -21,32 +21,25 @@ const Header = () => {
               <a href="#">HAKKIMIZDA</a>
               <ul className="header--menu-submenu">
                 <li><a href="/tr/hakkimizda/biz-kimiz/">BİZ KİMİZ?</a></li>
-                <li><a href="/tr/hakkimizda/vakif-senedimiz/">VAKIF SENEDİMİZ</a></li>
-                <li><a href="/tr/hakkimizda/tarihcemiz/">TARİHÇEMİZ</a></li>
+                <li><a href="/tr/hakkimizda/tarihcemiz/">HİKAYEMİZ</a></li>
                 <li><a href="/tr/hakkimizda/ekibimiz/">EKİBİMİZ</a></li>
-                <li><a href="/tr/hakkimizda/merkezimiz/">MERKEZİMİZ</a></li>
                 <li><a href="/tr/hakkimizda/basin-kiti/">BASIN ODASI</a></li>
                 <li><a href="/tr/hakkimizda/kurumsal-kimlik/">KURUMSAL KİMLİK</a></li>
                 <li><a href="/tr/hakkimizda/sss/">SIKÇA SORULAN SORULAR</a></li>
                 <li><a href="/tr/hakkimizda/yayinlarimiz/">YAYINLARIMIZ</a></li>
-                <li><a href="https://www.t3vakfi.org/tr/hakkimizda/mth/">MİLLİ TEKNOLOJİ HAMLESİ</a></li>
               </ul>
             </li>
             <li className="sub-menu">
               <a href="#">MARKALARIMIZ</a>
               <ul className="header--menu-submenu">
-                <li><a href="/tr/projelerimiz/teknofest">TEKNOFEST</a></li>
-                <li><a href="/tr/projelerimiz/t3-ai">T3 AI</a></li>
-                <li><a href="/tr/projelerimiz/deneyap">DENEYAP</a></li>
-                <li><a href="/tr/projelerimiz/deneyap-turkiye">DENEYAP TÜRKİYE</a></li>
-                <li><a href="/tr/projelerimiz/deneyap-kart">DENEYAP KART</a></li>
-                <li><a href="/tr/projelerimiz/bilim-turkiye">BİLİM TÜRKİYE</a></li>
-                <li><a href="/tr/projelerimiz/kesif-kampusu">KEŞİF KAMPÜSÜ</a></li>
-                <li><a href="/tr/projelerimiz/t3-girisim-merkezi">T3 GİRİŞİM MERKEZİ</a></li>
-                <li><a href="/tr/projelerimiz/take-off-girisim-zirvesi">TAKE OFF GİRİŞİM ZİRVESİ</a></li>
-                <li><a href="/tr/projelerimiz/t3-akademi">T3 AKADEMİ</a></li>
-                <li><a href="/tr/projelerimiz/ozdemir-bayraktar-milli-teknoloji-burs-programi">ÖZDEMİR BAYRAKTAR BURS PROGRAMI</a></li>
-                <li><a href="/tr/projelerimiz/teknolojinin-milli-takimlari-destek-programi">TEKNOLOJİNİN MİLLİ TAKIMLARI</a></li>
+                <li><a href="/tr/projelerimiz/teknofest">CEZERİ ROBOT LİGİ</a></li>
+                <li><a href="/tr/projelerimiz/t3-ai">ROBONEX ROBOT LİGİ</a></li>
+                <li><a href="/tr/projelerimiz/deneyap">TECH&CHILL FEST</a></li>
+                <li><a href="/tr/projelerimiz/deneyap-turkiye">HACK THE FUTURE MARATONLARI (HTF)</a></li>
+                <li><a href="/tr/projelerimiz/deneyap-kart">DRONE CUP</a></li>
+                <li><a href="/tr/projelerimiz/bilim-turkiye">INTECHNE GAMING HUB</a></li>
+                <li><a href="/tr/projelerimiz/t3-girisim-merkezi">INTECHNE GİRİŞİM KULÜBÜ</a></li>
+                <li><a href="/tr/projelerimiz/t3-akademi">INTECHNE AKADEMİ</a></li>
               </ul>
             </li>
             <li><a href="/tr/haberler/">HABERLER</a></li>

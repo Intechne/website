@@ -60,7 +60,7 @@ const ProjectsPage = () => {
                 <a href="/">Anasayfa</a>
                 <span className="slash">/</span>
                 <a href="https://www.teknofest.org/tr/">Markalarımız</a>
-                <span className="slash">/</span> <a>TEKNOFEST</a>
+                <span className="slash">/</span> <a>CEZERİ ROBOT LİGİ</a>
               </div>
               <h3></h3>
             </div>
@@ -73,7 +73,7 @@ const ProjectsPage = () => {
           <div className="col-12 col-md-3 col-lg-2">
             <div className="leftSideNew">
               <h3>Markalarımız</h3>
-              <a href="/tr/projelerimiz/teknofest"><p>TEKNOFEST</p></a>
+              <a href="/tr/projelerimiz/cezeri-robot-ligi"><p>CEZERİ ROBOT LİGİ</p></a>
               <a href="/tr/projelerimiz/t3-ai"><p>T3 AI</p></a>
               <a href="/tr/projelerimiz/deneyap-turkiye"><p>DENEYAP TÜRKİYE</p></a>
               <a href="/tr/projelerimiz/deneyap"><p>DENEYAP</p></a>

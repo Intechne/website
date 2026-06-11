@@ -35,7 +35,7 @@ const History = () => {
                     <h1>Hakkımızda</h1>
                     <p></p>
                     <p>
-                        Biz Teknotürk'üz
+                        Biz Intechne'yiz
 Teknolojiyi eğlenceli hale getiriyor, öğrenmeyi bir maceraya dönüştürüyoruz.
                     </p>
                     <p></p>
@@ -49,20 +49,14 @@ Teknolojiyi eğlenceli hale getiriyor, öğrenmeyi bir maceraya dönüştürüyo
                                 <li className="">
                                     <a href="/tr/hakkimizda/biz-kimiz/">BİZ KİMİZ?</a>
                                 </li>
-                                <li className="">
-                                    <a href="/tr/hakkimizda/vakif-senedimiz/">VAKIF SENEDİMİZ</a>
-                                </li>
                                 <li className="active">
-                                    <a href="/tr/hakkimizda/tarihcemiz/">TARİHÇEMİZ</a>
+                                    <a href="/tr/hakkimizda/hikayemiz/">HİKAYEMİZ</a>
                                 </li>
                                 <li className="">
                                     <a href="/tr/hakkimizda/ekibimiz/">EKİBİMİZ</a>
                                 </li>
                                 <li className="">
                                     <a href="/tr/hakkimizda/basin-kiti/">BASIN ODASI</a>
-                                </li>
-                                <li className="">
-                                    <a href="/tr/hakkimizda/merkezimiz/">MERKEZİMİZ</a>
                                 </li>
                                 <li className="">
                                     <a href="/tr/hakkimizda/kurumsal-kimlik/">KURUMSAL KİMLİK</a>
@@ -80,7 +74,7 @@ Teknolojiyi eğlenceli hale getiriyor, öğrenmeyi bir maceraya dönüştürüyo
                     <div className="col-12 col-md-8">
                         <div className="about--content" id="timelineContentContainer">
                             <div className="mainContainer"></div>
-                            <h2 className="text-center fw-bold mb-5">Kuruluş Öykümüz</h2>
+                            <h2 className="text-center fw-bold mb-5">Kuruluş Hikayemiz</h2>
                             <img
                                 src="https://cdnv2.t3vakfi.org/media/uploaded/sMzBP2K6NZI2PmQYyZ6Zzy5GGY8hGp7O.jpg"
                                 alt=""
@@ -88,17 +82,21 @@ Teknolojiyi eğlenceli hale getiriyor, öğrenmeyi bir maceraya dönüştürüyo
                             />
                             <div style={{ textAlign: 'center' }}>
                                 <strong>
-                                    Türkiye Teknoloji Takımı Vakfı olarak yola çıktığımızda gönlümüzde tek bir şey vardı; teknoloji üreterek ve geliştirerek Milli Teknoloji Hamlesi'ni daha da ileri taşıyan güçlü bir Türkiye…
+                                    Intechne olarak yola çıktığımızda gönlümüzde tek bir şey vardı; teknoloji üreterek ve geliştirerek Milli Teknoloji Hamlesi'ni daha da ileri taşıyan güçlü bir Türkiye…
                                 </strong>
                             </div>
 
                             <div style={{ textAlign: 'justify' }}>
-                                2016 yılının sonunda sosyal sorumluluk bilinci ve girişim ruhunu harmanlayan bir grup idealist mühendis ve profesyonel tarafından kurulan <strong>Türkiye Teknoloji Takımı Vakfı,</strong> ülkesini yitik sevdası olan yüksek teknolojiyle buluşturmak isteyen herkesi ortak bir paydada bir araya getirme amacıyla yola çıkmıştır. Kısa sürede Türkiye genelindeki binlerce gönüllü, paydaş ve emekçisiyle milyonlarca vatandaşımıza dokunarak büyük bir aile olmayı başarmıştır. Tarihimizden aldığı ilham ve üstün ahlak değerleriyle, bilim ve teknolojinin hizmet etmesi gereken amacı âdeta yeniden yorumlamış, kurulduğu günden bu yana çok sayıda özgün projeye imza atmıştır. <br />
-                                Türk tarihindeki <strong>KIZILELMA</strong> ülküsüne benzer bir kavram olan <strong>Milli Teknoloji Hamlesi</strong> vizyonunun temelinde; bir ideal uğrunda birleştiğinde neleri başarabildiğini tüm dünyaya ispatlayan bir milletin kendi ülkesine olan inancı yatmaktadır. <strong>“Yüksek Teknoloji Geliştiren Bir Türkiye”</strong> hedefiyle gece gündüz demeden çalışan ve Türkiye’nin en büyük sivil teknoloji inisiyatifi olan T3 Vakfı, çok sayıda özgün projesiyle bilim ve teknoloji alanında büyük bir toplumsal farkındalık, ekosistem ve paradigma kırılımı ortaya koymuştur. <br />
-                                Geleceğin teknoloji yarışlarında söz sahibi olabilmek adına ülkemizin en değerli hazinesi olan gençlerimiz için var gücüyle ve büyük bir özveriyle çalışan Türkiye Teknoloji Takımı Vakfı; özgün ve yenilikçi çalışmalarına takım ruhuyla hareket ederek ve hız kesmeden devam edecektir.
+                            Intechne olarak yola çıktığımızda vizyonumuz netti: Simülasyonların ötesine geçerek, teorik sınıflara sıkışmış mühendislik potansiyelini sahanın gerçekliğine taşımak ve Milli Teknoloji Hamlesi'nin itici gücü olacak donanımlı, pratik ve yenilmez bir nesil inşa etmek…
+
+Girişimci ruhu ve "Maker" kültürünü harmanlayan bir grup idealist mühendis tarafından kurulan Intechne Teknoloji, ülkesinin yüksek teknoloji vizyonuna inanan gençleri ortak bir arenada buluşturma amacıyla yola çıkmıştır. Kısa sürede kurduğumuz Robocube teknoloji topluluğu ve devasa robotik ligleriyle Türkiye genelinde binlerce gence dokunarak; sadece kod yazan değil, sahada kriz çözen büyük bir aile olmayı başardık. Kendi atölyelerimizden ve sahadan aldığımız ilhamla, geleneksel sistemleri ve ezberleri reddedip, teknolojinin insan potansiyeline hizmet etmesi gereken amacı yapay zeka (AI) ve donanımla adeta yeniden yorumladık.
+
+Milli Teknoloji Hamlesi'nin özünde yatan "kendi potansiyeline inanma" felsefesini bir adım ileriye taşıyoruz. “Yüksek Teknoloji Geliştiren ve İhraç Eden Bir Türkiye” hedefiyle gece gündüz demeden çalışırken; Areno Uç Bilişim (Edge-AI) donanımlarımız ve TechApp algoritmalarımızla büyük bir paradigma kırılımı ortaya koyduk. Kağıt üzerindeki özgeçmişleri (CV) rafa kaldırıp, yeteneği doğrudan sahanın kaosunda, milisaniyelik reflekslerle ve sıfır hatayla ölçen derin teknoloji (Deep-Tech) altyapımız, ülkemizin İK ve mühendislik ekosisteminde yeni bir çağ başlattı.
+
+Geleceğin küresel teknoloji yarışlarında söz sahibi olabilmek adına, ülkemizin en değerli hazinesi olan gençlerimizi "savaş testinden geçmiş" (battle-tested) gerçek mühendisler olarak endüstriyle buluşturmak için var gücümüzle çalışıyoruz. Intechne Teknoloji; otonom sistemler, akıllı donanımlar ve devasa robotik arenalarındaki özgün çalışmalarına, o sarsılmaz takım ruhuyla hız kesmeden devam edecektir.
                             </div>
 
-                            <h4 className="text-center fw-bold my-5">Tarihçemiz</h4>
+                            <h4 className="text-center fw-bold my-5">Hikayemiz</h4>
                             <div className="timelineMainContainer">
                                 <div className="backLine"></div>
                                 <div id="timelineContentArea" className="timelineContentContainer">
@@ -127,9 +125,9 @@ Teknolojiyi eğlenceli hale getiriyor, öğrenmeyi bir maceraya dönüştürüyo
                                         </div>
                                         <div className="contentContainer">
                                             <div className="contents">
-                                                <div className="year">2016</div>
+                                                <div className="year">2018</div>
                                                 <div className="text">
-                                                    Türkiye Teknoloji Takımı Vakfı, <strong>12 Aralık 2016</strong> tarihinde kuruldu.
+                                                    Intechne Teknoloji, <strong>10 Ekim 2018</strong> tarihinde kuruldu.
                                                 </div>
                                             </div>
                                         </div>
@@ -161,7 +159,7 @@ Teknolojiyi eğlenceli hale getiriyor, öğrenmeyi bir maceraya dönüştürüyo
                                                             <strong>T3 Girişim Merkezi Projesi</strong> başlatıldı.
                                                         </li>
                                                         <li>
-                                                            <strong>Teknolojinin Milli Takımları Destek Programı</strong> başlatıldı.
+                                                            <strong>Intechne Girişim Kulübü Programı</strong> başlatıldı.
                                                         </li>
                                                     </ul>
                                                 </div>
